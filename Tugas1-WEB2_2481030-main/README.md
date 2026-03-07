@@ -1,6 +1,6 @@
 # Membuat Web App dengan @Controller & Thymeleaf
 
-*Nama:* [Karistin Simbolon] <br>
-*NIM:* [2482003] <br>
-*Kelas:* [Sistem Informasi] <br>
+*Nama:* [Gosvelt Purba] <br>
+*NIM:* [2481030] <br>
+*Kelas:* [Teknik Informatika] <br>
 *Mata Kuliah:* [WEB 2] <br>
